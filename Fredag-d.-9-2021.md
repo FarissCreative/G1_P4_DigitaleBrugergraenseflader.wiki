@@ -2,6 +2,6 @@
 
 # Deltagende 
 
-# Dagsorden 
+# Dagsorden for idag 
 
 # Næste gang 
