@@ -3,7 +3,7 @@ Mødet gik ud på at få introduceret de nye medlemmer i gruppen og dannet en gr
 Under mødet blev der aftalt hvem der er projektleder(nadin) og fået lave projektplanen færdig og afleveret inden deadline d.8/9 
 
 # Deltagende
-Nadin, Nicole, Jonas, Xenia (julie 10:30) 
+Nadin, Nicole, Jonas, Xenia og julie 
 
 # Dagsorden for idag 
 Færdiggørelse af:
