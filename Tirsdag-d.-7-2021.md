@@ -16,3 +16,6 @@ Færdiggørelse af:
 
 # Næste gang 
 Påbegynder empathy fasen
+- Field ressource
+- netografi
+- inforafik
