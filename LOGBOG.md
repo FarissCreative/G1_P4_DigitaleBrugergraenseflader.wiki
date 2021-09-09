@@ -1,2 +1,3 @@
 # Oversigt
-[Tirsdag-d.-7-2021](https://github.com/FarissCreative/G1_P4_DigitaleBrugergraenseflader/wiki/Tirsdag-d.-7-2021)
+[Tirsdag-d.-7-/9-2021](https://github.com/FarissCreative/G1_P4_DigitaleBrugergraenseflader/wiki/Tirsdag-d.-7-2021)
+[Onsdag-d.-8-/9-2021](https://github.com/FarissCreative/G1_P4_DigitaleBrugergraenseflader/wiki/Onsdag-8-9-2021)
