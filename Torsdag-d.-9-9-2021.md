@@ -7,7 +7,7 @@ Fra fase 1. Empathy til fase 2 Define - derved skift af SCRUM Master fra Nadin t
 
 
 
-## # daily scrum notering
+##daily scrum notering
 
 Svært at lave user-matrix, user scenario mapping og user goals uden fokusområde/problemstilling
 Oversigt over data og sortering af indsamlede data
@@ -15,7 +15,7 @@ Rune via mail har svaret at vi hurtigst muligt vil modtage data fra UCL vedr. fr
 Gruppen er kommet til enighed om at fase 1-2 skal være færdig inden kl 14 fredag. (Infografik laves over weekenden og mandag morgen er alle klar over at vi påbegynder fase 3 der)
 
 
-## #Tidspunkt 12:15 - ??
+##Tidspunkt 12:15 - ??
 
 ## Deltagende
 Nadin, Nicole, Jonas, Xenia og julie
