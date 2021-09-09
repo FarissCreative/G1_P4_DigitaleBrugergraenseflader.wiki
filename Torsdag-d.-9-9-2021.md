@@ -20,15 +20,15 @@ Gruppen er kommet til enighed om at fase 1-2 skal være færdig inden kl 14 fred
 ## Deltagende
 Nadin, Nicole, Jonas, Xenia og julie
 
-## Dagsorden for idag
-### Opsummering på indsamlet data
+## ## Dagsorden for idag
+### ### Opsummering på indsamlet data
 Sortering af data
 Fokusområde og problemstilling valgt
 User-matrix, user scenario mapping, user goals udført
 lave en backlog (to do liste)
 Infografik snakkes igennem. 
 
-### Næste gang (fredag 10/9)
+### ### Næste gang (fredag 10/9)
 Opsummering udført arbejde
 Udarbejd user flow i undervisning (baseret på indsamlet data)
 Påbegyndelse på infografik (laves hen over weekenden) 
