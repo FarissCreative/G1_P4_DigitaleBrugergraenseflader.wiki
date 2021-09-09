@@ -21,6 +21,7 @@ Nadin, Nicole, Jonas, Xenia og julie
 - User Matrix og userstory
 - Persona 
 - Scenariomapping
+User goal
 
 # Næste gang 
 - infografik.
