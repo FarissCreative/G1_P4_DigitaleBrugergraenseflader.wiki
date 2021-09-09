@@ -1,4 +1,5 @@
 # Beskrivelse 
+Går fra empathy fasen til define fasen.
 
 
 ## Daily scrum notering
@@ -16,8 +17,13 @@ Nadin, Nicole, Jonas, Xenia og julie
 - User Matrix og userstory
 - Opsummering på indsamlet data. 
 - Sortering af indsamlet data.
+- Fokusområde
+- User Matrix og userstory
+- Persona 
+- Scenariomapping
 
 # Næste gang 
-- Påbegyndelse på infografik.
+- infografik.
+- restorspective af forrige spint
 
 
