@@ -1,5 +1,3 @@
-# Logbog over Tirsdag:
-
 # Beskrivelse
 I dag mødte vi 08:15 hvor vi startede ud med vejledning/feedback fra vores lærer, Kristin. Herefter arbejdede vi videre med dagens gøremål som bla. var Styleguide, UI Patterns og Infografik. 
 
