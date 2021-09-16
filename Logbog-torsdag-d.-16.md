@@ -21,10 +21,10 @@ I morgen skal scrum master rollen gives videre til Julie. I sprint 4 (prototypin
 * Fungeret godt med zoom møde
 * Arbejde online over XD (alle har kunne bidrage).
 
-**Hvad var ikke godt? **
+**Hvad var ikke godt?**
 * At skulle hjem efter undervisning og mødes på zoom --> ville hellere blive på skolen og færdiggøre dagen.
 
 
-**Hvad kan vi tage med videre? **
+**Hvad kan vi tage med videre?**
 - Mere vejledning fra lærerne 
 - Spørg hellere engang for meget, end engang for lidt! Vi skal være bedre til at spørge lærerne, hvis vi er i tvivl om noget.. 
