@@ -9,6 +9,6 @@ Nadin, Nicole, Jonas, Julie og Xenia
 # Dagsorden for i dag
 Få vejledning på UI som vi lavede i går. 
 
-# Næste gang (onsdag)
+# Næste gang (torsdag)
 Næste gang skal vi have kigget vores xd igennem og se om der kan forbedres elementer. Vi skal blive enige om valg af knapper!!
 Derudover skal Scrum Master rollen gives videre til Julie, da vi skifter sprint/fase fra Ideate til Prototype. 
