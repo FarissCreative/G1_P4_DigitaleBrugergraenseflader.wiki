@@ -6,4 +6,4 @@
 * [Mandag d. 13/09/2021](https://github.com/FarissCreative/G1_P4_DigitaleBrugergraenseflader/wiki/Logbog-mandag-d.-13-sep)
 * [Tirsdag d. 14/09/2021](https://github.com/FarissCreative/G1_P4_DigitaleBrugergraenseflader/wiki/Logbog-tirsdag-d.-14)
 * [Onsdag d. 15/09/2021](https://github.com/FarissCreative/G1_P4_DigitaleBrugergraenseflader/wiki/Logbog-onsdag-d.-15-sep)
-* [Torsdag d. 16 sep ](https://github.com/FarissCreative/G1_P4_DigitaleBrugergraenseflader/wiki/Logbog-torsdag-d.-16)
+* [Torsdag d. 16/09/2021 ](https://github.com/FarissCreative/G1_P4_DigitaleBrugergraenseflader/wiki/Logbog-torsdag-d.-16)
