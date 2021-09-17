@@ -1,0 +1,16 @@
+Logbog Fredag. 17 September
+
+Beskrivelse
+Vi mødtes på Zoom kl. 08.15. Og samlede op på de ting vi nåede i går og gik derefter igang med dagens gøremål.
+
+Tidspunkt 08:15 - 11:15.
+Deltagende
+Nadin, Jonas, Julie og Xenia
+
+Dagsorden for i dag
+Vi afslutter sprint 3. Vi gennemgår Scrum planen og Julie overtager rollen som Scrum master i sprint4. Vi samler op på gårsdagens uafsluttede opgaver. Vi skal have færdiggjort Memory Game og User flow high fidelity. Vi skal ha' lavet en liste og en oversigt over kode. 
+
+Næste gang (Mandag)
+Skal vi påbegynde vores kode. Vi har udarbejdet en oversigt, så vi hele tiden har et overblik over hvad, som skal med.
+
+GOD WEEKEND ;)
