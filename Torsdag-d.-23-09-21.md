@@ -1,4 +1,4 @@
-# Logbog torsdag d. 16
+# Logbog torsdag d. 23
 
 # Beskrivelse
 Vi mødte i dag fysisk i klassen kl 09:00. og færdiggjorte alle vores sider.
